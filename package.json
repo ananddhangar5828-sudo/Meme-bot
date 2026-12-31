@@ -1,0 +1,13 @@
+{
+  "name": "aura-memer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A configurable Discord meme bot with admin-only slash commands and safe-by-default Reddit filtering.",
+  "main": "bot.js",
+  "scripts": { "start": "node bot.js" },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "discord.js": "^14.22.1"
+  }
+}
